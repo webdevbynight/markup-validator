@@ -1,5 +1,5 @@
-name: Install pnpm and setup Node.js
-description: Composite action to install pnpm and setup Node.js used in several workflows
+name: Install pnpm, setup Node.js and install dependencies
+description: Composite action to install pnpm, setup Node.js and install dependencies used in several workflows
 
 runs:
   using: "composite"
@@ -9,3 +9,6 @@ runs:
       with:
         version: 12
         runtime: node@lts
+    - name: Install dependencies
+      shell: bash
+      run: pnpm install
