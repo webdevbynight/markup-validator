@@ -61,12 +61,12 @@ Awesome! You are now able to contribute to markup-validator.
 
 #### Available commands
 
-- `pnpm biome`: checks imports organisation and linting and formating errors and fixes them,
-- `pnpm biome:check`: only checks imports organisation, linting and formating,
-- `pnpm format`: checks formating errors only and fixes them,
-- `pnpm format:check`: only checks formating errors,
-- `pnpm lint`: checks linting errors only and fixes them,
-- `pnpm lint:check`: only checks linting errors,
+- `pnpm biome`: checks imports organisation and linting and formatting errors and fixes them,
+- `pnpm biome:check`: only checks imports organisation, linting and formatting,
+- `pnpm biome:format`: checks formatting errors only and fixes them,
+- `pnpm biome:format:check`: only checks formatting errors,
+- `pnpm biome:lint`: checks linting errors only and fixes them,
+- `pnpm biome:lint:check`: only checks linting errors,
 - `pnpm build`: runs the TypeScript compiler once,
 - `pnpm dev`: runs both the TypeScript compiler and the test suites in watch mode,
 - `pnpm tsc:watch`: runs the TypeScript compiler in watch mode,
@@ -150,7 +150,7 @@ To ensure consistency and quality throughout the source code, all code modificat
 - a test for every possible case introduced by your code change,
 - valid commit message(s).
 
-### Linting and formating
+### Linting and formatting
 
 markup-validator uses [Biome](https://biomejs.dev) for linting and formatting. Biome linting and formatting will be automatically checked and run when committing.
 
