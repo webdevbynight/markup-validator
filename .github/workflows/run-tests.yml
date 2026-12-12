@@ -23,7 +23,5 @@ jobs:
         run: pnpm add typescript
       - name: Install Vitest
         run: pnpm add vitest
-      - name: Build the package
-        run: pnpm build
       - name: Run Vitest
         run: pnpm test
