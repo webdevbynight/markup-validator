@@ -1,5 +1,15 @@
 # markup-validator
 
+## 0.4.0
+
+### Minor changes
+
+- add support for Yarn (#247) ([`b52b681`](https://github.com/webdevbynight/markup-validator/commit/b52b68130662a88f34cbe1e83c7fd3d679602aa5))
+
+---
+
+**Full changelog:** [`v0.3.0...v0.4.0`](https://github.com/webdevbynight/markup-validator/compare/v0.3.0...v0.4.0)
+
 ## 0.3.0
 
 ### Minor changes
