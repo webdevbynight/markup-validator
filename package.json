@@ -1,6 +1,6 @@
 {
   "name": "markup-validator",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Check the markup validity of HTML, CSS, SVG and MathML files using the W3C validator",
   "keywords": [
     "css",
