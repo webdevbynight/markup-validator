@@ -21,7 +21,7 @@
       "automerge": true
     },
     {
-      "matchPackageNames": ["node", "npm", "pnpm"],
+      "matchPackageNames": ["node", "npm", "pnpm", "yarn"],
       "enabled": false
     }
   ],

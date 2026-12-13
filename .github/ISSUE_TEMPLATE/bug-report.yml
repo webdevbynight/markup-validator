@@ -45,9 +45,9 @@ body:
   - type: input
     id: package-manager-version
     attributes:
-      label: npm / pnpm version
-      description: The version of npm / pnpm you are using (please check the [versions supported](https://github.com/webdevbynight/markup-validator/blob/main/SECURITY.md#supported-package-manager-versions)).
-      placeholder: pnpm 10.7.0
+      label: npm / pnpm / yarn version
+      description: The version of npm / pnpm / yarn you are using (please check the [versions supported](https://github.com/webdevbynight/markup-validator/blob/main/SECURITY.md#supported-package-manager-versions)).
+      placeholder: pnpm 11.1.3
     validations:
       required: true
   - type: textarea
