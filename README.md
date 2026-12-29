@@ -20,6 +20,11 @@ Install package for Node.js:
 ```
 pnpm add --save-dev markup-validator
 ```
+You can also install it using `yarn`:
+
+```
+yarn add --dev markup-validator
+```
 You can also install it using `npm`:
 
 ```
