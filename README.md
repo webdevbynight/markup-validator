@@ -91,6 +91,8 @@ CLI arguments: `-i <level>`, `--ignore-level <level>`
 
 Skips unwanted messages. When set to `"warning"`, both the `"info"` level and the `"warning"` level are skipped.
 
+When using the CLI, pass `null` as a literal string (e.g.: `--ignore-level null`) to skip no messages.
+
 ### CLI
 
 markup-validator can be used as a CLI tool.

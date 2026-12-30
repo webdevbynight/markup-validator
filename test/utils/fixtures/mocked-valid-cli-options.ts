@@ -1,6 +1,6 @@
 import type { MarkupValidatorOptions } from "../../../src/types.js";
 
-export const mockedArgs: { args: string[]; expected: MarkupValidatorOptions }[] = [
+export const mockedValidCliOptions: { args: string[]; expected: MarkupValidatorOptions }[] = [
   {
     args: [],
     expected: {}
@@ -36,5 +36,29 @@ export const mockedArgs: { args: string[]; expected: MarkupValidatorOptions }[] 
   {
     args: ["-d"],
     expected: { dryRun: true }
+  },
+  {
+    args: ["--ignore-level", "info"],
+    expected: { ignoreLevel: "info" }
+  },
+  {
+    args: ["-i", "warning"],
+    expected: { ignoreLevel: "warning" }
+  },
+  {
+    args: ["--ignore-level", "null"],
+    expected: { ignoreLevel: null }
+  },
+  {
+    args: ["-i", "null"],
+    expected: { ignoreLevel: null }
+  },
+  {
+    args: ["--languages", "html", "html", "css"],
+    expected: { languages: ["html", "css"] }
+  },
+  {
+    args: ["-di", "warning", "--paths", "docs"],
+    expected: { dryRun: true, ignoreLevel: "warning", paths: ["docs"] }
   }
 ];

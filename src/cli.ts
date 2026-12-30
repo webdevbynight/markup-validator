@@ -1,7 +1,8 @@
 import process from "node:process";
 
 import { MarkupValidator } from "./markup-validator.js";
-import { parseArgs } from "./utils/parse-args.js";
+import { getAvailableCliFlags } from "./utils/get-available-cli-flags.js";
+import { parseCliArgs } from "./utils/parse-cli-args.js";
 import { showHelp } from "./utils/show-help.js";
 import { showVersion } from "./utils/show-version.js";
 
@@ -16,7 +17,13 @@ export const cli = async (): Promise<void> => {
   } else if (args.includes("--version") || args.includes("-v")) {
     showVersion();
   } else {
-    const validator = new MarkupValidator(parseArgs(args));
-    await validator.validate();
+    try {
+      const options = getAvailableCliFlags();
+      const validator = new MarkupValidator(parseCliArgs(args, options));
+      await validator.validate();
+    } catch (error) {
+      console.error(error instanceof Error ? error.message : error);
+      process.exit(1);
+    }
   }
 };

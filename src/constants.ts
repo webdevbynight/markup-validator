@@ -71,3 +71,4 @@ export const EXTENSIONS_PER_LANGUAGE: Record<Language, string[]> = {
   svg: [".svg"],
   mathml: [".mml"]
 };
+export const IGNORE_LEVELS = ["info", "warning", null];
