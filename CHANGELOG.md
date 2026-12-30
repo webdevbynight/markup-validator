@@ -1,5 +1,15 @@
 # markup-validator
 
+## 0.4.1
+
+### Patch changes
+
+- better parse CLI options (#261) ([`d8e9c15`](https://github.com/webdevbynight/markup-validator/commit/d8e9c159b098f54c3f703bf09299decff6822c1e))
+
+---
+
+**Full changelog:** [`v0.4.0...v0.4.1`](https://github.com/webdevbynight/markup-validator/compare/v0.4.0...v0.4.1)
+
 ## 0.4.0
 
 ### Minor changes
