@@ -141,4 +141,4 @@ const validate = await validator.validate();
 
 ## Copyright & licence
 
-© 2026 Victor Brito — Released under the [MIT licence](./LICENSE).
+© 2026-present Victor Brito — Released under the [MIT licence](./LICENSE).
