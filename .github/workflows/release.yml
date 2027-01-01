@@ -38,6 +38,6 @@ jobs:
       - name: Build the package
         run: pnpm build
       - name: Release
-        uses: release-change/action@b9dfe6dbaa754232aa1bdeacc1b9555979086b2d # v0.1.6
+        uses: release-change/action@36b40c547ba68d44ea7776322da5a9b864ea77ff # v0.1.7
         with:
           github-token: ${{ steps.app-token.outputs.token }}
